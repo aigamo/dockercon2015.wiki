@@ -19,7 +19,7 @@ Essentially, it is a developer tool that provides framework for visually configu
 ##Tech stack
 
 ##Next steps
-Responsive web interface.
-Mobile UI concept deployment. Serve files to Docker from your phone.
+* Responsive web interface.
+* Mobile UI concept deployment. Serve files to Docker from your phone.
 
 
