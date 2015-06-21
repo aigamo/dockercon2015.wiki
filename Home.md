@@ -1,3 +1,5 @@
+![](https://cloud.githubusercontent.com/assets/9400723/8273248/6f13b578-1819-11e5-8519-34d65b8a631c.png)
+
 # Pancake : a GUI editor for Docker
 
 
