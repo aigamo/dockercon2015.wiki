@@ -17,9 +17,10 @@ Essentially, it is a developer tool that provides framework for visually configu
 * [Gideon Kory](https://www.linkedin.com/pub/gideon-kory/56/188/8aa) (Product Management, Marketing Guru)
 
 ##Tech stack
-* Javascript [!jslogo](http://cdn.frontpagemag.com/wp-content/uploads/2014/04/javascript.png)
+* Javascript ![](http://cdn.frontpagemag.com/wp-content/uploads/2014/04/javascript.png)
 * HTML [!html-logo](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1ie4diCuYAUB-zoC5Rc-vAJjXUIlOdDEV_LyPe2bphROEH2Iz)
-* Docker[!docker-logo](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGDWdPKUPjPqL3kjZGigg9E67jVYSRum6Ywp5s34kHk7xOBMhp)
+* Docker[!docker-logo](https://encrypted-tbn1.gstatic.com/images?=tbn:ANd9GcRGDWdPKUPjPqL3kjZGigg9E67jVYSRum6Ywp5s34kHk7xOBMhp)
+
 ##Next steps
 * Responsive web interface.
 * Mobile UI concept deployment. Serve files to Docker from your phone.
