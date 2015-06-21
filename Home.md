@@ -17,15 +17,15 @@ Essentially, it is a developer tool that provides framework for visually configu
 * [Gideon Kory](https://www.linkedin.com/pub/gideon-kory/56/188/8aa) (Product Management, Marketing Guru)
 
 ##Tech stack
-#Javascript 
+###Javascript 
 
 ![](http://cmoreira.net/logos-showcase/file/2013/03/javascript.png)
 
-#HTML
+###HTML
  
 ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1ie4diCuYAUB-zoC5Rc-vAJjXUIlOdDEV_LyPe2bphROEH2Iz)
 
-#Docker
+###Docker
 ![](http://www.architecting.it/wp-content/uploads/2014/06/DockerLogo.png)
 
 ##Next steps
